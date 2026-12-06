@@ -1,0 +1,4 @@
+Data: 800 
+Food: 900 
+Tfare: 900 
+Electricity: 1990Electricity: 1990Electricity: 1990Electricity: 1990Electricity: 1990Electricity: 1990Electricity: 1990Electricity: 1990Electricity: 1990

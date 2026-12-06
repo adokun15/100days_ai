@@ -1,0 +1,10 @@
+Today I'm learning about file management 
+and Object Oriented Programming.
+Im building a cli expense tracker to solidify
+my python skill. 
+I wrote python years ago 
+but javascript overwrote and redesign what I had in
+my head. The next few weeks is 
+going to be about python and all its application.
+Before jumping into Machine learning. 
+This is my day 1.

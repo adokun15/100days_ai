@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Transport",
+        "price": 900
+    },
+    {
+        "name": "Food",
+        "price": 500
+    },
+    {
+        "name": "Data",
+        "price": 800
+    }
+]
